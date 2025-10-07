@@ -2,6 +2,14 @@
 - Blog: [FastAPI Lab-1](https://www.mlwithramin.com/blog/streamlit-lab1)
 ---
 
+
+
+## Lab 2
+
+I used a wine dataset for this lab. I loaded the pkl file that I had already trained for Lab 1 with some small changes in the UI specific to this dataset.
+
+![alt text](image.png)
+
 ## Streamlit Introduction
 
 Data Science models often need to be shared and presented in an interactive manner for various applications. Streamlit provides a convenient platform to build user-friendly interfaces, allowing practitioners to showcase their remarkable machine learning models to a broader audience effectively.
